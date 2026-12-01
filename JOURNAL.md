@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 4 | Tier 1 | 14h | 5 |
+| Week 4 | Tier 1 | 14.15h | 5 |
 
 ## Contents
 
@@ -98,7 +98,7 @@ The 3D view-
 
 ### 2026-11-01: This is the last entry and finishing of this project. I've done all things and the next part is to get the hardware and build it. Though there are many challenges, i think i can solve these from my ex
 
-**1.33h**
+**1.48h**
 
 This is the last entry and finishing of this project. I've done all things and the next part is to get the hardware and build it. Though there are many challenges, i think i can solve these from my experience.
 In this session i finalized the PCb and I made the gerber files. Also i wrote down the whole firmware suitable for my tool and updated my github repo and did some unfinished stuffs.
@@ -109,3 +109,5 @@ In this session i finalized the PCb and I made the gerber files. Also i wrote do
 .
 
 [Timelapse](https://lookout.hackclub.com/api/media/f4c6c50b-d03b-4a3b-ab13-cc7af1c9effa/video.mp4)
+
+[Timelapse](https://lookout.hackclub.com/api/media/d4b3f19b-8f66-42c6-adb3-f9690e457dfe/video.mp4)
