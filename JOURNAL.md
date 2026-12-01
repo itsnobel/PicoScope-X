@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 4 | Tier 2 | 13.94h | 5 |
+| Week 4 | Tier 1 | 13.94h | 5 |
 
 ## Contents
 
@@ -28,6 +28,7 @@
 
 I researched what thing i'm going to make and what componnts would be perfect for my project. i rejected many ideas and brought new ones to make this as fine as possible
 in this session i discovered what everyone is building, whats my need and why i need the thing im going to build. I will make a oscilloscope that will help me a lot in future
+
 
 ![image](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/7d15b84cd3760d6e70d38393b35011da99a9e7b3e5e341758e97da7d785ddb85.png)
 
@@ -54,31 +55,44 @@ Upgraded the github repo what thing i will actually make.  Again, researched for
 
 **6.75h**
 
-I thought for several hours about the project. Where each components would be placed, in which side they will be placed etc etc. The in the time laps i started the schematic after my research is completed. i use gemini to understand what pin do what and then applied them according to what he say. The first schematic design had a problm. so i had to do it again. this kinda looks like a mess so it took a lot of time.
+I thought for several hours about the project. Where each components would be placed, in which side they will be placed etc etc. The in the time laps i started the schematic after my research is completed. i use gemini to understand what pin do what and then applied them according to what he say. The first schematic design had a problem. so i had to do it again. this kinda looks like a mess so it took a lot of time.
 
+ 
+First a[[roch of designing schematic-
 ![Screenshot 2026-10-30 194149](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/d0e3d69dffe4f1927eb71bba29236a6a8dcd0c313b7a86441763d76c54d2917f.png)
-
+2nd approch-
 ![Screenshot 2026-10-31 122141](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/dc76a07af74a2dc9f1b68ccc16d192996326eb73eb731585e426eeeedad091fc.png)
-
+The TFT screen Pinout-
 ![Screenshot 2026-10-31 122806](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/0b076e0aeaff43f75853f0e32d1486379c522393dd98099ad83f4c99cd05aad0.png)
 
-![Screenshot 2026-10-31 125900](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/43e0b371e9f30703e70bc791e0b7ac48341dfbb5f94436be5842e331c766f14b.png)
+made some other connections-
 
 ![Screenshot 2026-10-31 140513](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/b9894b6af9ddfad70a28124d14aade8f3a0ac36793afccde3b0bf1b9b9848fee.png)
 
+
+Finishing the schematic-
 ![Screenshot 2026-10-31 224611](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/18c0fada19b9e776b9dcf155b31868718ba7e52ab47033acc0ec1a4d19ea994f.png)
 
 Finishing the schematic i moved to make the pcb. and it was quite tricky because i had to overlap some components in both sides to match what im gonna make and after doing a lot of work, it finished successfully.
 
+Placing all components-
 ![Screenshot 2026-10-31 224947](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/7f81947e2b08827c96adabefd77f28464a5b6f09b9cc292e8dc86df4e29c1927.png)
 
+
+placing them on right place-
 ![Screenshot 2026-10-31 225850](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/42d0cb96b936b3106d54be922454f786f85b30af3d860cf44355baa4fd24bb14.png)
+
+
+After routing-
+![Screenshot 2026-10-31 230616](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/1068d565c7ca9a5b96ef33e538e3988022e018d5afed6ff2dd8b4eec6f73611d.png)
+
+The 2Dview-
 
 ![Screenshot 2026-10-31 230250](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/e94af900fa0ff2b8825574bff0be70e5563966c47d5aa7d5056a1c4ebbc80443.png)
 
-![Screenshot 2026-10-31 230305](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/1435cffdba0321ec34f893a8c1474c437d39e5c6cf52dbb72290db28182afba1.png)
 
-![Screenshot 2026-10-31 230616](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/1068d565c7ca9a5b96ef33e538e3988022e018d5afed6ff2dd8b4eec6f73611d.png)
+The 3D view-
+![Screenshot 2026-10-31 230305](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/1435cffdba0321ec34f893a8c1474c437d39e5c6cf52dbb72290db28182afba1.png)
 
 [Timelapse](https://lookout.hackclub.com/api/media/eaea4aeb-133a-465a-8acc-41b5ba8e2158/video.mp4)
 
@@ -88,6 +102,7 @@ Finishing the schematic i moved to make the pcb. and it was quite tricky because
 
 This is the last entry and finishing of this project. I've done all things and the next part is to get the hardware and build it. Though there are many challenges, i think i can solve these from my experience.
 In this session i finalized the PCb and I made the gerber files. Also i wrote down the whole firmware suitable for my tool and updated my github repo and did some unfinished stuffs.
+
 
 ![Screenshot 2026-10-31 230450](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/6140616837c87c0c09399ee052354fcbb9a961f007a37cab151310ef6f18d96c.png)
 
