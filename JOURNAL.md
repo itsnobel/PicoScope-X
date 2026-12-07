@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 4 | Tier 1 | 31.38h | 10 |
+| Week 4 | Tier 1 | 31.78h | 10 |
 
 ## Contents
 
@@ -251,7 +251,7 @@ GND_1 net:
 
 ### 2026-12-07: I have to make the firmware and update the github repositoy. i researched in the internet and found that none of the people have made an oscilloscope with TFT screen, RP2350 and multi channel system.
 
-**3h**
+**3.4h**
 
 I have to make the firmware and update the github repositoy. i researched in the internet and found that none of the people have made an oscilloscope with TFT screen, RP2350 and multi channel system. So i have to make the firmware totally from scratch.
 I researched how good is Ai to make firmware
