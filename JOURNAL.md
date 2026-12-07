@@ -48,6 +48,17 @@ And i found that this project will be perfect for teir 1 half life project.
 **2.4h**
 
 Researched what things i can add in PICOSCOPE-X. I thought i would add a camera as well. But RP2040 hasnt enough pin for adding a camera. ESP32 3s has enough but that is not completable to make an oscilloscope. So i thought to ad RP2040 and esp32 3S microcontroller together. But i figured it out that it is a very complex mechannism that would take lot more tome and i am not ready to do that. Finaly, i enlisted which products i would need to make what i want. In the last of the session i worked a while for a previous project.
+These things i researched-
+
+![image](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/f5f542631a0c86f0f84622dd29b6431b2a263b9f8492fbeb24b07b48b35f7d01.png)
+
+![image](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/4bf3895d58d1416b31aa8579e585f3bce90e2e843abad92b7c02469250e8fb9b.png)
+
+![image](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/d9bcc25fe9072217eb11143cd9d90e13dbc03f2f69ead90a09f7efe007bdbc2d.png)
+
+![image](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/45ea9b789c171e78a9ce0e0e87bd0b20c48633696a82e0c92aa9492d06cea2c9.png)
+
+![image](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/9f6412fed75aca2f1d974bccc3bf7efb787ffd121c19f7dec66cad82f4454c8b.png)
 
 [Timelapse](https://lookout.hackclub.com/api/media/6f88eea6-115d-4542-8b05-126877f0c48e/video.mp4)
 
