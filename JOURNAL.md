@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 4 | Tier 1 | 29.38h | 9 |
+| Week 4 | Tier 1 | 28.38h | 9 |
 
 ## Contents
 
@@ -221,7 +221,7 @@ Still it is not complete. I have many works yet to be done. there are very small
 
 ### 2026-12-07: This is the future session im going to perform. I have 6 hours left to edit sessions, but this is my sleep time so i will do it later. now in 4 hours i've many things to do.
 
-**4h**
+**3h**
 
 This is the future session im going to perform. I have 6 hours left to edit sessions, but this is my sleep time so i will do it later. now in 4 hours i've many things to do. 
 Firstly I'll change place some of the components. This will take .75 hour
