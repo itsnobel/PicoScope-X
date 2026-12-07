@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 4 | Tier 1 | 31.88h | 10 |
+| Week 4 | Tier 1 | 31.28h | 10 |
 
 ## Contents
 
@@ -29,13 +29,17 @@
 
 ### 2026-10-29: I researched what thing i'm going to make and what componnts would be perfect for my project. i rejected many ideas and brought new ones to make this as fine as possible
 
-**2.52h**
+**1.92h**
 
 I researched what thing i'm going to make and what componnts would be perfect for my project. i rejected many ideas and brought new ones to make this as fine as possible
-in this session i discovered what everyone is building, whats my need and why i need the thing im going to build. I will make a oscilloscope that will help me a lot in future
-
+in this session i discovered what everyone is building, whats my need and why i need the thing im going to build. I will make a oscilloscope that will help me a lot in future as i am a enthusiast in electronics.
+And i found that this project will be perfect for teir 1 half life project.
 
 ![image](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/7d15b84cd3760d6e70d38393b35011da99a9e7b3e5e341758e97da7d785ddb85.png)
+
+![image](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/df3584660bd1a2f67ca2b7716acd463e8d1e7cf6f955bc6b7538cb6efbf9c283.png)
+
+![image](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/747d6771047f244aab39b6adc45cc6c509b52af5c0fd8baa9848adbc2059ae76.png)
 
 [Timelapse](https://lookout.hackclub.com/api/media/390903b5-9236-4a97-a3b0-9f9639f59c33/video.mp4)
 
