@@ -31,9 +31,31 @@ The 2d view-
 3D view-
     <img width="1155" height="572" alt="Screenshot 2026-12-20 004540" src="https://github.com/user-attachments/assets/5479db6a-a952-4cb7-9b58-c311c7f2d2a0" />
 
+---
+
+Bills Of Materials(BOM)
+
+## Bill of Materials (BOM)
+
+| Item | Qty | Supplier | Cost/Item | Total Cost | Link |
+| :--- | :---: | :--- | :---: | :---: | :--- |
+| Raspberry Pi Pico 2 (RP2350) | 1 | RoboticsBD | $13.22 | $13.22 | [RoboticsBD](https://store.roboticsbd.com/raspberry-pi/4358-raspberry-pi-pico-2-compatible-development-board-rp2350-microcontroller-usb-type-c-robotics-bangladesh.html) |
+| 3.2 inch SPI TFT Display (ILI9341) | 1 | BDTronics | $11.86 | $11.86 | [BDTronics](https://www.bdtronics.com/3-2-inch-tft-spi-lcd-display-with-touch-panel-240-320-screen-ili9341-driver.html) |
+| Rotary Encoder with Push Button | 2 | RoboticsBD | $1.40 | $2.80 | [RoboticsBD](https://store.roboticsbd.com/electronics-module/2041-360-degree-rotary-encoder-brick-sensor-module-robotics-bangladesh.html) |
+| 3.7V 1200mAh Li-Po Battery with TP4056 | 1 | Hossain Electronics | $1.50 | $1.50 | Local (Rajshahi) |
+| BNC Female Jack Panel Mount | 2 | RoboticsBD | $0.70 | $1.40 | [RoboticsBD](https://store.roboticsbd.com/connector/3606-bnc-to-screw-terminal-adapter-female-robotics-bangladesh.html) |
+| Passive components | 1 | Hossain Electronics | $3.00 | $3.00 | Local (Rajshahi) |
+| Custom PCB Fabrication | 1 | JLCPCB | $7.00 | $7.00 | [JLCPCB](https://jlcpcb.com) |
+| MCP6002-E/P | 1 | BDTronics | $0.60 | $0.60 | [BDTronics](https://www.bdtronics.com/24lc256-e-p-eeprom-32kx8-2-5v-pdip-8.html) |
+| CD74HC4053E | 1 | Hossain Electronics | $0.50 | $0.50 | Local (Rajshahi) |
+| INA219BID | 1 | Hossain Electronics | $1.70 | $1.70 | Local (Rajshahi) |
+| IRFZ44N MOSFET | 1 | RoboticsBD | $0.40 | $0.40 | [RoboticsBD](https://store.roboticsbd.com/analog-ics-/1277-irfz44n-mosfet-robotics-bangladesh.html) |
+| Estimated total shipping | 1 | — | — | $2.00 | — |
+| **Grand Total** | | | | **$45.98** | |
+
 ## Repository Structure
 PicoScope-X
-├── PCB/              # EasyEDA schematic files, PCB layout, and gerbers
-├── firmware/         # source code for RP2350
-├── docs/             # Datasheets, pinout diagrams, and testing logs
-└── README.md         # Project documentation
+    ├── PCB/              # EasyEDA schematic files, PCB layout, and gerbers
+    ├── firmware/         # source code for RP2350
+    ├── docs/             # Datasheets, pinout diagrams, and testing logs
+    └── README.md         # Project documentation
