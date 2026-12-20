@@ -6,7 +6,7 @@
 > [!NOTE]
 > This devlog is mirrored from [Half Life](https://halflife.hackclub.com) ([open the project](https://halflife.hackclub.com/projects/t0i3pfdarnf1acc1a0unebk0)). Editing it here will not change the platform's copy, and the next sync overwrites this file.
 
-> PicoScope-X is a compact, handheld, lightweight and portable powerful oscilloscope powered by Raspberry Pi Pico 2 (RP2350). It has 4-channel logic analyzer. This build features auto-ranging analog front-end (AFE), real-time power monitoring, a 3.2" TFT display to show outputs in sine waves, rectangles or triangles according to which signal we'll measure. Also onboard micro-SD data logging can help to sort out all data.
+> A portable unit comprising both an RP2350 oscilloscope and 4 channel logic analyzer, with auto-ranging front end and real-time power measurement, plus a 3.2” TFT to display both. Both PCB and software have been set-up to allow me to check (and re-check) the front end and SD recording functionality when I procure my test units.
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
