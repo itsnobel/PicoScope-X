@@ -1,5 +1,5 @@
 # PicoScope-X Firmware
-
+It is a prototype firmware, made for initial setup. If the firmware runs perfectly, then all the components and their connections are perfect. This firm will be changed and modified again while experimenting with Aerodeck in real time. This firm is mostly made of AI and it will be modified and developed later.
 ## Build (from `firmware/`)
 ```bash
 export PICO_SDK_PATH=/path/to/pico-sdk
