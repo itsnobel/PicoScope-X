@@ -1,4 +1,13 @@
 #pragma once
+
+#include <stddef.h>
+#include <stdint.h>
 #include "scope_types.h"
 
-void ui_draw_frame(const ScopeFrame& frame, size_t trig_idx, const PowerTelemetry& pwr);
+namespace ui {
+
+void draw_static_chrome();
+void draw_frame(const ScopeFrame& frame, size_t trigger_offset,
+                const ScopeStats& stats, const PowerTelemetry& power);
+
+} // namespace ui
