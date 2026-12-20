@@ -1,11 +1,13 @@
-#include "serial_stream.h"
-#include <stdio.h>
+#pragma once
 
-void serial_send_summary(const ScopeFrame& frame, size_t trig_idx, const PowerTelemetry& pwr) {
-    printf("TRIG:%u,CH0:%u,CH1:%u,L0:%u,VBUS:%.3f\n",
-           unsigned(trig_idx),
-           unsigned(frame.ch0[trig_idx]),
-           unsigned(frame.ch1[trig_idx]),
-           unsigned(frame.logic[trig_idx] & 0x0F),
-           pwr.valid ? pwr.bus_volts : -1.0f);
-}
+#include <stddef.h>
+#include <stdint.h>
+#include "scope_types.h"
+
+namespace serial_stream {
+
+void send_summary(const ScopeFrame& frame, size_t trigger_offset,
+                  const ScopeStats& stats, const PowerTelemetry& power);
+void send_csv_frame(const ScopeFrame& frame, size_t trigger_offset, size_t max_samples = 64u);
+
+} // namespace serial_stream
