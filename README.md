@@ -14,22 +14,31 @@ Two analogue (GPIO26 and GPIO27) inputs are analysed through centre and AC coupl
 
 EasyEDA Schematic
 ---
-<img width="2250" height="1756" alt="Schematic_Picoscope_2026-12-20" src="https://github.com/user-attachments/assets/151a901a-b9bd-42f7-997e-c83f7bcc00b8" />
+<img width="2250" height="1752" alt="Schematic_Picoscope_2026-12-27" src="https://github.com/user-attachments/assets/659928d3-2f97-4eda-b7ca-7dc86ac8dcf9" />
+
 ---
-The PCB designs are kinda cool. Looks like professional design.
+Routed PCB:
+
+<img width="1072" height="580" alt="Screenshot 2026-12-26 144119" src="https://github.com/user-attachments/assets/66ea318e-bf4c-4757-a437-6ea2c40a619d" />
+
+Front Side:
+<img width="1262" height="660" alt="PCB_PCB_Picoscope_2_2026-12-27" src="https://github.com/user-attachments/assets/235f7815-dc46-455c-9657-96fe661e5ab7" />
+Bottom Side:
+
+<img width="1262" height="691" alt="PCB_PCB_Picoscope_2_2026-12-27 (1)" src="https://github.com/user-attachments/assets/d4c43e7e-c48a-422a-848f-206249be85ae" />
+
 ---
-<img width="1082" height="584" alt="Screenshot 2026-12-20 002654" src="https://github.com/user-attachments/assets/057ced1a-8cc7-4966-a612-92de50177682" />
-<img width="1136" height="759" alt="Screenshot 2026-12-20 003653" src="https://github.com/user-attachments/assets/70d3c7de-9a2c-4186-909d-4b8c53c781f2" />
-<img width="1097" height="665" alt="Screenshot 2026-12-20 003702" src="https://github.com/user-attachments/assets/98d77f73-97b9-4a68-bc8c-f1b51ffbe825" />
----
-The 2d view-
-    Toplayer
-    <img width="1141" height="638" alt="Screenshot 2026-12-20 004449" src="https://github.com/user-attachments/assets/c5a310ac-0c24-4366-b2de-a498476b6a01" />
-    Bottomlayer
-    <img width="1160" height="647" alt="Screenshot 2026-12-20 004501" src="https://github.com/user-attachments/assets/8810482c-693a-49db-8bc2-f0877482d2f6" />
+The 2d view:
+    Toplayer:
+    <img width="1492" height="747" alt="image" src="https://github.com/user-attachments/assets/60735816-fd98-4771-9f0b-408fba98c272" />
+    Bottomlayer:
+    <img width="1488" height="735" alt="image" src="https://github.com/user-attachments/assets/23e8ca5c-987d-4254-9830-6aabe21b3f7e" />
+
+    
 ---
 3D view-
-    <img width="1155" height="572" alt="Screenshot 2026-12-20 004540" src="https://github.com/user-attachments/assets/5479db6a-a952-4cb7-9b58-c311c7f2d2a0" />
+    <img width="1476" height="805" alt="Screenshot 2026-12-27 180108" src="https://github.com/user-attachments/assets/c5170928-4ea9-4422-b3ac-8884c39f7e35" />
+
 
 ---
 
